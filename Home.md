@@ -2,12 +2,13 @@
 * LinkedList linkedList
 * Testing
 
-**Node.cs**
+**Node.cs** _Shedd_
 * Node previous, next
 * string value
 * Node(Node p, Node n, string val)
 
 **LinkedList.cs**
+* Node head _Shedd_
 * void AddFirst(string value)
 * void AddLast(string value)
 * string GetFirst()
