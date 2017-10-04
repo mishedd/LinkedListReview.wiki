@@ -1,4 +1,4 @@
-**Program.cs**
+**Program.cs** _Shedd and Alex_
 * LinkedList linkedList
 * Testing
 
@@ -14,5 +14,5 @@
 * string GetFirst() _Alex_
 * string GetLast() _Alex_
 * string Get(int index) _Shedd_
-* string ToString()
+* string ToString() _Shedd_
 * Node GetNode(int index) _Shedd_
