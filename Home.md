@@ -9,10 +9,10 @@
 
 **LinkedList.cs**
 * Node head _Shedd_
-* void AddFirst(string value)
-* void AddLast(string value)
-* string GetFirst()
+* void AddFirst(string value) _Alex_
+* void AddLast(string value) _Shedd_
+* string GetFirst() _Alex_
 * string GetLast()
-* string Get(int index)
+* string Get(int index) _Shedd_
 * string ToString()
-* Node GetNode(int index)
+* Node GetNode(int index) _Shedd_
