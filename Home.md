@@ -12,7 +12,7 @@
 * void AddFirst(string value) _Alex_
 * void AddLast(string value) _Shedd_
 * string GetFirst() _Alex_
-* string GetLast()
+* string GetLast() _Alex_
 * string Get(int index) _Shedd_
 * string ToString()
 * Node GetNode(int index) _Shedd_
